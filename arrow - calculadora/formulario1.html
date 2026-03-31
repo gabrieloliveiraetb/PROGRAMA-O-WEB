@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculadora</title>
+<script src="script1.js" defer></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<div class="card" style="width: 28rem; margin: 20px auto;">
+    <img src="img/dobro.jpeg" class="card-img-top" alt="calculadora">
+    <div class="card-body">
+        <h1>Calculadora</h1>
+        
+        <form id="numeroForm">
+            <label for="numero">Digite um número:</label>
+            <input type="number" id="numero" name="numero" class="form-control mb-2" step="any" required>
+            
+            <label for="operacao">Escolha a operação:</label>
+            <select id="operacao" class="form-select mb-2">
+                <option value="quadrado">Quadrado (x²)</option>
+                <option value="cubo">Cubo (x³)</option>
+                <option value="raiz">Raiz Quadrada (√x)</option>
+            </select>
+            
+            <button type="submit" class="btn btn-success">Calcular</button>
+        </form>
+        
+        <h5 class="card-title mt-3">Resultado:</h5>
+        <p class="card-text" id="resultado"></p>
+        
+        <h5 class="card-title mt-3">Histórico:</h5>
+        <ul id="listaHistorico" class="list-group">
+            <li class="list-group-item">Nenhuma operação realizada</li>
+        </ul>
+    </div>
+</div>
+</body>
+</html>
